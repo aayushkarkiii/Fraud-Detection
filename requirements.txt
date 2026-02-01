@@ -1,0 +1,10 @@
+python-dotenv
+requests
+matplotlib
+numpy
+pandas
+scikit-learn
+fastapi
+uvicorn[standard]
+python-multipart
+jinja2
