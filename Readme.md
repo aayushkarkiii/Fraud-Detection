@@ -13,7 +13,7 @@ A Python + FastAPI web application that detects potentially fraudulent transacti
 
 ## 🧰 Tech Stack
 
-- **Python 3.10+** - Core programming language
+- **Python 3.12+** - Core programming language
 - **FastAPI** - Modern web framework for building APIs
 - **scikit-learn** - Isolation Forest ML algorithm for anomaly/fraud detection
 - **pandas** - Data manipulation and CSV handling
@@ -136,9 +136,9 @@ python core/parser.py transactions.csv
 - [ ] Implement supervised learning with labeled fraud data
 - [ ] Add multi-user support and authentication
 
-## 👤 Author
+##  Author
 
-Made with ❤️ for fraud detection use cases
+
 
 ---
 
